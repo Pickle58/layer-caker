@@ -2,8 +2,8 @@ import {defineCliConfig} from 'sanity/cli'
 
 export default defineCliConfig({
   api: {
-    projectId: 'your-project-id',
-    dataset: 'your-dataset',
+    projectId: 'au68ljh9',
+    dataset: 'production',
   },
   typegen: {
     path: './src/**/*.{ts,tsx,js,jsx}',
